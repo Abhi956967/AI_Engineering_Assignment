@@ -1,0 +1,9 @@
+langchain==0.3.25
+langchain-groq==0.3.2
+langchain-core==0.3.60
+langgraph==0.2.76
+langgraph-checkpoint==2.0.26
+sentence-transformers==3.4.1
+faiss-cpu==1.9.0.post1
+python-dotenv==1.1.0
+numpy==1.26.4
